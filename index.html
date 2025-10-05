@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio de Base de datos local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="formulario">
+        <h1>Directorio</h1>
+        <br>
+        <form id="formDirectorio">
+            <input type="text" id="nombre" placeholder="Usuario" required /><br>
+            <input type="number" id="telefono" placeholder="Telefono" required /><br>
+            <input type="text" id="ciudad" placeholder="Lugar" required /><br>
+            <button type="submit" id="btnGuardar">➕ Agregar Usuario</button>
+        </form>
+        <ul id=lista></ul>       
+    </div>
+    <script src="idb.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

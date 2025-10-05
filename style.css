@@ -1,0 +1,127 @@
+/* ====== Reset básico ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ====== Fondo general ====== */
+body {
+  background-color: #121212; /* Fondo oscuro */
+  color: #f5f5f5;            /* Texto claro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ====== Contenedor formulario ====== */
+.formulario {
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 550px;
+  text-align: center;
+}
+
+.formulario h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* ====== Inputs ====== */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: #2c2c2c;
+  color: #f5f5f5;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  background: #383838;
+  border: 1px solid #4cafef;
+}
+
+/* ====== Botón moderno ====== */
+form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #4cafef, #1976d2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.6);
+}
+
+/* ====== Lista de usuarios ====== */
+#lista {
+
+
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid #1976d2;
+  background: var(--card);
+}
+
+#lista li {
+  background: #2a2a2a;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Botones de acción dentro de la lista */
+#lista button {
+  margin: 0 8px;
+  padding: 6px 7px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.2s ease;
+  margin-bottom: 10px;
+}
+
+#lista button:first-of-type {
+  background: #ff5252; /* Botón eliminar */
+}
+
+#lista button:first-of-type:hover {
+  background: #ff1744;
+}
+
+#lista button:last-of-type {
+  background: #4caf50; /* Botón editar */
+}
+
+#lista button:last-of-type:hover {
+  background: #43a047;
+}
